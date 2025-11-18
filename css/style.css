@@ -1,0 +1,149 @@
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+     background-color: #f0f8ff;
+    color: #000000; /* تأكد من أن النص يظهر بوضوح فوق الخلفية */
+    text-align: center;
+    padding: 20px;
+    transition: background-color 0.3s, color 0.3s;
+      font-weight: 900;
+}
+
+
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+header h1{
+    font-weight: 900;
+}
+main {
+    display: flex;
+    justify-content: center; /* إضافة لتحسين التخطيط */
+   user-select: none;
+}
+
+header p {
+    margin: 5px 0 15px;
+    font-size: 18px;
+    color: #555;
+}
+
+body.dark-mode header p {
+    color: #ccc;
+}
+.audio{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+}
+section {
+    margin: 20px auto;
+    padding: 20px;
+     background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.43)), url("/uploads/IMG-20251118-WA0003.png");
+    background-position: center;
+    background-size: cover; /* يعمل جيداً على الموبايل، لكن يمكن تغييره إلى contain إذا كانت الصورة تحتاج تعديل */
+    background-repeat: no-repeat;
+    border-radius: 15px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode section {
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+}
+
+button {
+    background-color: #2e8b57;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode button {
+    background-color: #3cb371;
+    color: #fff;
+}
+
+#counter {
+    font-size: 36px;
+    margin: 10px 0;
+    transition: transform 0.2s;
+}
+#duaList{
+    font-size: 12px;
+  
+}
+/* Media Queries للاستجابة على الموبايل */
+@media (max-width: 768px) {
+    body {
+        padding: 15px; /* تقليل الحشو لتوفير مساحة */
+        font-size: 14px; /* تقليل حجم الخط العام قليلاً */
+    }
+
+    main {
+        flex-direction: column; /* عرض العناصر عمودياً على الموبايل */
+        align-items: stretch; /* تمديد العناصر لتناسب العرض */
+    }
+
+    header p {
+        font-size: 16px; /* تقليل حجم الخط */
+        margin: 5px 0 10px;
+    }
+
+    section {
+        max-width: 90%; /* جعل العرض 90% من الشاشة بدلاً من 400px ثابت */
+        padding: 15px; /* تقليل الحشو */
+        margin: 15px auto;
+    }
+
+    button {
+        padding: 8px 16px; /* تقليل الحشو للأزرار */
+        font-size: 14px; /* تقليل حجم الخط */
+        margin: 3px; /* تقليل الهامش */
+    }
+
+    #counter {
+        font-size: 28px; /* تقليل حجم الخط للعداد */
+        margin: 8px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 10px; /* حشو أقل للشاشات الصغيرة جداً */
+        font-size: 12px; /* حجم خط أصغر */
+    }
+
+    header p {
+        font-size: 14px;
+        margin: 3px 0 8px;
+    }
+
+    section {
+     width: 100%;
+    max-width: 95%;
+    padding: 60px 0px;
+    margin: 20px auto;
+    border-radius: 10px;
+    }
+
+    button {
+        padding: 6px 12px;
+        font-size: 12px;
+        margin: 2px;
+        border-radius: 8px;
+    }
+
+    #counter {
+        font-size: 24px; /* حجم أصغر للعداد */
+        margin: 5px 0;
+    }
+}
